@@ -1,0 +1,521 @@
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  background-color: #fdf5f5;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  height: 320px;
+  background: url("../images/blood_packet\ bg3.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+}
+
+/* light overlay if you want */
+/* .hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.1);
+} */
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: #be1010;
+
+}
+
+.hero-content h1 {
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: 0.9;
+
+}
+
+/* BUTTON */
+.hero-content button {
+  margin-left: 0;
+  margin-top: 25px;
+  padding: 10px 30px;
+  background-color: #be1010;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* STRIP BELOW HERO */
+.info-strip {
+  background-color: #fdf5f5;
+  padding: 40px 15px;
+  text-align: center;
+}
+
+.info-strip p {
+  width: 58%;
+  font-size: 1.1rem;
+  margin: 0 auto;
+  color: #be1010;
+  font-weight: 600;
+  line-height: 1.6;
+  font-family: sans-serif;
+  text-transform: capitalize;
+  letter-spacing: 1;
+}
+
+/* MODAL POPUP */
+
+/* trigger button */
+.open-modal-btn {
+  margin: 40px;
+  padding: 10px 20px;
+  background: #be1010;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: none;
+  /* hidden by default */
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* modal box */
+.age-modal {
+  background: #fff;
+  border-radius: 6px;
+  width: 90%;
+  max-width: 520px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/* header */
+.age-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.age-modal-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.close-btn {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* body */
+.age-modal-body {
+  padding: 18px 20px 5px;
+  text-align: center;
+}
+
+.age-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.age-box {
+  min-width: 120px;
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.age-box.active {
+  background: #be1010;
+  color: #fff;
+  border-color: #be1010;
+}
+
+.age-info {
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* footer */
+.age-modal-footer {
+  padding: 10px 18px 15px;
+  text-align: center;
+}
+
+.close-footer-btn {
+  padding: 7px 18px;
+  background: #be1010;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Section-3 */
+:root {
+  --bg: #fdf5f5;
+  --card: #ffffff;
+  --ink: #1e1e1e;
+  --muted: #4b4b4b;
+  --accent: #c61e2b;
+  /* red-ish (for feel) */
+  --shadow: 0 10px 30px rgba(0, 0, 0, .08);
+  --radius: 14px;
+}
+
+/* *{ box-sizing: border-box; }
+
+    body{
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    } */
+
+.blood-hero {
+  background-color: var(--bg);
+  max-width: 1180px;
+  margin-left: auto;
+
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 18px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* LEFT: image panel */
+.hero-media {
+
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  min-height: 340px;
+  background: #ddd;
+  position: relative;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 443px;
+  object-fit: cover;
+  display: block;
+}
+
+/* RIGHT: 2 rows (top + bottom) each with two cards */
+.hero-content {
+  display: grid;
+  gap: 18px;
+  padding: 20px 18px;
+  margin-left: 10%;
+  text-transform: capitalize;
+}
+
+.card-row {
+  display: grid;
+  grid-template-columns: 200px 200px 1fr;
+  gap: 18px;
+}
+
+.info-card {
+  background-color: white;
+  padding: 18px 16px;
+  box-shadow: var(--shadow);
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.info-title {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .2px;
+  margin: 0 0 8px 0;
+  color: black;
+}
+
+.info-body {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: black;
+  width: 160px;
+
+
+}
+
+
+/* Chart section */
+.blood-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  
+  
+  
+  margin-left: 85px;
+}
+
+/* LEFT IMAGE */
+.image-box {
+  padding: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+.image-box img {
+  width: 80%;
+  
+  object-fit: contain;
+  display: block;
+}
+
+/* RIGHT PANEL (TEXT) */
+.info-panel {
+  background: #BE1010;
+  color: white;
+  padding-top: 60px;
+  padding-left: 30px;
+  padding-right: 30px;
+  width: 95%;
+
+}
+
+.info-panel h2 {
+  margin-left: 20px;
+
+} 
+  
+
+.info-panel p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-top: 22px;
+  margin-left: 20px;
+  width: 90%;
+ 
+}
+
+
+/* section-4 */
+.blood-type-info {
+  background: #fdecec;
+  /* soft light pink background */
+  padding: 40px 20px;
+  text-align: center;
+  font-family: "Roboto", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.blood-type-info h2 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.blood-type-info p {
+  margin-top:0 ;
+  margin-bottom: 0;
+  width: 70%;
+  font-size: 1.1rem;
+  line-height: 1.2;
+  color: #222;
+}
+
+/* =========================
+   MEDIA QUERIES
+   ========================= */
+
+/* ---------- LARGE TABLETS (max-width: 992px) ---------- */
+@media (max-width: 992px) {
+
+  /* HERO */
+  .hero {
+    height: 260px;
+    padding-left: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 26px;
+  }
+
+  /* INFO STRIP */
+  .info-strip p {
+    width: 80%;
+    font-size: 1rem;
+  }
+
+  /* BLOOD HERO SECTION */
+  .blood-hero {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .hero-media img {
+    height: 300px;
+  }
+
+  .card-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* CHART SECTION */
+  .blood-section {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+
+  .info-panel {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .info-panel h2 {
+    font-size: 26px;
+  }
+}
+
+/* ---------- TABLETS / LARGE MOBILES (max-width: 768px) ---------- */
+@media (max-width: 768px) {
+
+  /* HERO */
+  .hero {
+    height: 200px;
+    padding-left: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 22px;
+  }
+
+  /* INFO STRIP */
+  .info-strip p {
+    width: 90%;
+    font-size: 0.95rem;
+  }
+
+  /* CARDS */
+  .card-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* CHART SECTION */
+  .image-box img {
+    width: 95%;
+  }
+
+  .info-panel h2 {
+    font-size: 22px;
+  }
+
+  .info-panel p {
+    font-size: 0.9rem;
+  }
+
+  /* SECTION-4 */
+  .blood-type-info h2 {
+    font-size: 18px;
+  }
+
+  .blood-type-info p {
+    width: 85%;
+    font-size: 1rem;
+    line-height: 1.25;
+  }
+}
+
+/* ---------- SMALL MOBILES (max-width: 480px) ---------- */
+@media (max-width: 480px) {
+
+  /* HERO */
+  .hero {
+    height: 160px;
+    padding-left: 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 18px;
+  }
+
+  .hero-content button {
+    padding: 8px 18px;
+    font-size: 0.8rem;
+  }
+
+  /* STRIP */
+  .info-strip {
+    padding: 25px 10px;
+  }
+
+  /* CARDS */
+  .info-card {
+    padding: 15px;
+  }
+
+  .info-title {
+    font-size: 14px;
+  }
+
+  .info-body {
+    width: 100%;
+    font-size: 0.75rem;
+  }
+
+  /* CHART PANEL */
+  .info-panel h2 {
+    font-size: 20px;
+  }
+
+  .info-panel p {
+    font-size: 0.85rem;
+  }
+
+  /* SECTION-4 */
+  .blood-type-info {
+    padding: 30px 15px;
+  }
+
+  .blood-type-info h2 {
+    font-size: 17px;
+  }
+
+  .blood-type-info p {
+    width: 95%;
+    font-size: 0.95rem;
+    line-height: 1.3;
+  }
+}

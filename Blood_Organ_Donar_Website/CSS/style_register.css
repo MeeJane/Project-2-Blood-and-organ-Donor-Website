@@ -1,0 +1,175 @@
+.register {
+    background: #f3f3f3;
+    font-family:"Roboto", Arial, sans-serif;
+}
+
+.register .signup-container {
+    width: 70%;
+    margin: 30px auto;
+    background: rgba(228, 227, 227,0.5);
+    border-radius: 10px;
+    padding-bottom: 30px;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+.register .header {
+    background: #BE1010;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+}
+
+.register form {
+    margin-top: 43px;
+    padding: 25px 40px;
+    margin-left: 15px;
+}
+
+.register .form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.register .form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.register .form-group.full {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.register label {
+    margin-bottom: 6px;
+    
+    font-size: 1rem;
+}
+
+.register input {
+    width: 88%;
+    padding: 7px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.register .captcha-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register .captcha-text {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #b10a0a;
+  
+    letter-spacing: 3px;
+    font-family: "Luckiest Guy";
+}
+
+.register .submit-btn {
+    margin: 20px auto;
+    display: block;
+    padding: 7px 15px;
+    background: #c10d0d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.register .submit-btn:hover {
+    background: #a30b0b;
+}
+
+
+/* Tablet devices (768px and down) */
+@media (max-width: 768px) {
+  .register .signup-container {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .register .header {
+    font-size: 20px;
+    padding: 12px;
+  }
+
+  .register form {
+    margin-top: 30px;
+    padding: 20px 25px;
+    margin-left: 0;
+  }
+
+  .register .form-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .register .form-group input {
+    width: 100%;
+  }
+
+  .register .captcha-text {
+    font-size: 24px;
+    letter-spacing: 2px;
+  }
+
+  .register .submit-btn {
+    width: 60%;
+    padding: 10px 20px;
+  }
+}
+
+/* Mobile devices (480px and down) */
+@media (max-width: 480px) {
+  .register .signup-container {
+    width: 95%;
+    margin: 15px auto;
+    padding-bottom: 20px;
+  }
+
+  .register .header {
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .register form {
+    margin-top: 25px;
+    padding: 15px 20px;
+  }
+
+  .register label {
+    font-size: 0.9rem;
+  }
+
+  .register input {
+    padding: 10px;
+    font-size: 16px; /* Touch-friendly */
+  }
+
+  .register .captcha-text {
+    font-size: 20px;
+    letter-spacing: 1.5px;
+  }
+
+  .register .submit-btn {
+    width: 80%;
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+
+  .register .captcha-box {
+    margin-top: 15px;
+  }
+}

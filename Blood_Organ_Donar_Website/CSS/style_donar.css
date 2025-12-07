@@ -1,0 +1,190 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto",Arial, sans-serif;
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-left: 4.2%;
+    padding: 10px;
+    align-items: flex-start;
+}
+.sign_up h1 {
+    margin-top:40px ;
+    margin-left: 22%;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+.sign_up h4{
+    margin-left: 19%;
+    margin-bottom: 20px;
+}
+.sign_up p{
+    margin-left: 19%;
+    font-size: 0.8rem;
+}
+.form-container {
+    width: 320px;
+    margin-top: 10px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    font-size: 14px;
+    color: black;
+    font-weight: 400;
+}
+
+input {
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 8px 0;
+    font-size: 14px;
+    outline: none;
+    font-weight: 400;
+
+}
+
+input:focus {
+    border-bottom: 1px solid #000;
+}
+
+.btn {
+    margin-top: 25px;
+    background: #BE1010;   /* Red color */
+    color: white;
+    padding: 12px 0;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.create {
+    margin-top: 30px;
+    margin-bottom: 12%;
+}
+
+.image-box{
+    width: 45vw;
+    height: 53vh;
+    margin-top: 10%;
+    justify-content: center;
+    align-items: center;
+    /* background-color: #555; */
+}
+
+.image-box img {
+    margin-left: 13%;
+    width: 100%;
+    height:100%
+}
+
+
+/* Tablet devices (768px and down) */
+@media (max-width: 768px) {
+  .login-container {
+    margin-left: 0;
+    width: 100%;
+    padding: 20px 10px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sign_up h1 {
+    margin-left: 0;
+    text-align: center;
+    font-size: 28px;
+    margin-top: 20px;
+  }
+
+  .sign_up h4, .sign_up p {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .form-container {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .image-box {
+    width: 90vw;
+    height: 40vh;
+    margin-top: 20px;
+    order: -1; /* Image above form on tablet */
+  }
+
+  .image-box img {
+    margin-left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .create {
+    margin-bottom: 20px;
+  }
+}
+
+/* Mobile devices (480px and down) */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 15px 5px;
+  }
+
+  .sign_up h1 {
+    font-size: 24px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+  }
+
+  .sign_up h4 {
+    font-size: 16px;
+  }
+
+  .sign_up p {
+    font-size: 0.75rem;
+  }
+
+  .form-container {
+    width: 95%;
+    padding: 0 10px;
+  }
+
+  label {
+    font-size: 13px;
+  }
+
+  input {
+    font-size: 13px;
+    padding: 6px 0;
+  }
+
+  .btn {
+    font-size: 0.85rem;
+    padding: 10px 0;
+  }
+
+  .image-box {
+    width: 100vw;
+    height: 30vh;
+    margin-top: 10px;
+  }
+
+  .image-box img {
+    height: 100%;
+  }
+
+  .create {
+    margin-bottom: 10%;
+  }
+}
+

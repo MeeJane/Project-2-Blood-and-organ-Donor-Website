@@ -1,0 +1,197 @@
+/* SECTION BACKGROUND */
+.why-donate {
+    position: relative;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url("../images/hand_blood.jpg") no-repeat center;
+
+    padding: 30px 0;
+    color: white;
+    text-align: left;
+}
+
+/* Dark overlay */
+.why-donate .overlay-1 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(209, 208, 208, 0.1);
+    z-index: 1;
+}
+
+.why-donate .content {
+    position: relative;
+    z-index: 2;
+    width: 80%;
+    margin: auto;
+}
+
+/* TITLE */
+.why-donate h2 {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.why-donate hr {
+    width: 100%;
+    margin-top: 15px;
+    border: 0;
+    border-bottom: 1px solid #ccc;
+}
+
+/* WHITE BOX */
+.why-donate .box {
+    background: rgba(61, 61, 61, 0.4);
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    line-height: 1.1;
+    letter-spacing: 1.4;
+    text-align: left;
+    width: 85%;
+}
+
+
+/* BUTTONS */
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 40px;
+    justify-content: left;
+    margin-bottom: 50px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    display: flex;
+    align-items: center;    
+    gap: 10px;
+}
+.btn a{
+    display: flex;
+    align-items: center;    
+    gap: 10px;
+
+}
+
+.donate {
+    background-color: #BE1010;
+}
+
+.register {
+    background-color: #BE1010;
+   
+}
+
+.btn img {
+    width: 18px;
+}
+.btn a img{
+    width: 25px;
+}
+
+.benefits-section {
+    padding-top: 20px;
+    background-color: rgba(4, 41, 15, 0.6);
+    padding-bottom: 5px;
+    
+}
+
+.before-section{
+    margin-top: 40px;
+    padding-top: 40px;
+    background-color: rgba(49, 6, 6, 0.9);
+    padding-bottom: 5px;
+
+}
+
+.about .buttons a{
+    text-decoration: none;
+    color: white;
+}
+
+/* Tablet devices */
+@media (max-width: 768px) {
+  .why-donate {
+    padding: 20px 15px;
+    text-align: center;
+  }
+
+  .why-donate .content {
+    width: 95%;
+    margin: auto;
+  }
+
+  .why-donate h2 {
+    font-size: 22px;
+  }
+
+  .why-donate .box {
+    width: 100%;
+    font-size: 0.85rem;
+    padding: 20px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+
+  .btn {
+    justify-content: center;
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+
+  .btn img {
+    width: 16px;
+  }
+  
+  .btn a img {
+    width: 20px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+  .why-donate {
+    padding: 15px 10px;
+  }
+
+  .why-donate h2 {
+    font-size: 18px;
+  }
+
+  .why-donate .box {
+    padding: 15px;
+    font-size: 0.8rem;
+  }
+
+  .buttons {
+    gap: 10px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 8px 15px;
+  }
+
+  .btn img {
+    width: 14px;
+  }
+
+  .btn a img {
+    width: 18px;
+  }
+}
+

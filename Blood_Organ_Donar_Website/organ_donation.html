@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organ Donation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style_index.css">
+    <link rel="stylesheet" href="CSS/style_org_don.css">
+
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/hrt_hand_logo.png" alt="Logo">
+        </div>
+
+        <nav class="nav-links">
+            <a href="blood_organ_index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="organ_donation.html">Looking For Blood</a>
+            <a href="organ_donation.html">Organ Donation</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+        <div class="right-section">
+            <input type="text" placeholder="Search" class="search-box">
+            <a href="sign_up_form.html"><img src="images/sign_up_icon.png" alt="sign up icon"></a>
+        </div>
+    </header>
+    <div class="organ">
+
+
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <h1>
+                    ALL<br>
+                    ABOUT<br>
+                    BLOOD
+                </h1>
+                <!-- Trigger button -->
+                <button class="open-modal-btn">Am I Eligible?</button>
+            </div>
+        </section>
+
+        <!-- TEXT STRIP BELOW -->
+        <section class="info-strip">
+            <p>
+                The need for blood is constant, and because there's no substitute for blood,
+                New Zealand relies on the generosity of everyday heroes like you to make sure
+                there's enough available for those who need it.
+            </p>
+        </section>
+
+        <!-- OVERLAY + MODAL -->
+        <div class="overlay" id="overlay">
+            <div class="age-modal">
+                <div class="age-modal-header">
+                    <h3>How Old Are You?</h3>
+                    <span class="close-btn" id="closeBtn">&times;</span>
+                </div>
+
+                <div class="age-modal-body">
+                    <div class="age-buttons">
+                        <button class="age-box">Under 16</button>
+                        <button class="age-box">16–24 Years</button>
+                        <button class="age-box active">24–70 Years</button>
+                        <button class="age-box">Over 71 Years</button>
+                    </div>
+
+                    <p class="age-info">
+                        To donate plasma you must weigh 50 kg or more and be 150 cm or taller.
+                        To check if you can donate blood click the button below.
+                    </p>
+                </div>
+
+                <div class="age-modal-footer">
+                    <button class="close-footer-btn" id="footerCloseBtn">Close</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="blood-hero">
+            <!-- LEFT IMAGE -->
+            <div class="hero-media">
+                <img src="images/process.jpg" alt="Blood donation process" />
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="hero-content">
+
+                <!-- TOP ROW -->
+                <div class="card-row">
+                    <div class="info-card tint-red">
+                        <h3 class="info-title">Red Blood Cells</h3>
+                        <p class="info-body">
+                            Red Blood Cells carry oxygen through the body.<br><br>
+                            Red Blood Cells must be transfused within 35 days.
+                        </p>
+                    </div>
+
+                    <div class="info-card tint-white">
+                        <h3 class="info-title">White Blood Cells</h3>
+                        <p class="info-body">
+                            White Blood Cells help defend the body from disease and foreign matter.<br><br>
+                            White Blood Cells last 24 hours.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- BOTTOM ROW -->
+                <div class="card-row">
+                    <div class="info-card">
+                        <h3 class="info-title">Platelets</h3>
+                        <p class="info-body">
+                            Platelets have unique blood clotting properties.<br><br>
+                            Platelets must be transfused within 7 days.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3 class="info-title">Plasma</h3>
+                        <p class="info-body">
+                            Plasma makes up over half the volume of blood and is packed with proteins and
+                            antibodies.<br>
+                            Plasma can be frozen for up to 2 years or made into 11 lifesaving products.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="blood-section">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="image-box">
+                <img src="images/Giver-Receiver-Chart__ScaleMaxWidthWzcwMF0.png" alt="Blood compatibility chart">
+            </div>
+
+            <!-- RIGHT SIDE TEXT -->
+            <div class="info-panel">
+                <h2>Why Your Blood Group Is Important</h2>
+
+                <p>Did You Know We Have Two Main Blood Group Systems Which Help Decide Who Gets Your Blood? The ABO
+                    System And The Rh(D) Type.</p>
+
+                <p>The Combination Of These Two Systems Give Us The Eight Commonly-Known Blood Types: A+, A-, B+, B-,
+                    O+, O-, AB+, AB-.</p>
+
+                <p>Knowing The Right Blood Type To Give A Patient Can Prevent Complications Following A Blood
+                    Transfusion For Doctors And Surgeons.</p>
+
+                <p>Do You Know What Blood Type You Are? Check Out The Givers/Receivers Chart To See Who You're
+                    Compatible With.</p>
+            </div>
+
+        </section>
+
+        <section class="blood-type-info">
+            <h2>What's my type?</h2><br>
+
+            <p>Your blood type is inherited from your biological parents, similar to how your hair and eye colour are
+                determined. It all comes down to genetics!</p>
+
+            <h2>ABO Blood Group System</h2>
+                <p>A and B genes, within the ABO system, are co-dominant, meaning that they will be expressed wherever the
+                gene is present. However, the O gene will only be expressed in the absence of an A or B gene.</p>
+
+            <h2>Rh(D) Blood Group System</h2>
+                <p>The Rh(D) gene is also dominant and will be expressed if inherited from either parent. If you do not
+                carry the Rh(D) gene you will be Rh(D) negative.</p>
+        </section>
+
+
+    </div>
+
+
+
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Looking for Blood</a>
+                <a href="#">Blood Availability</a>
+                <a href="#">Blood Bank Directory</a>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-box">
+                <h3>Services</h3>
+                <a href="#">Want to Donate Blood</a>
+                <a href="#">Blood Donation Camps</a>
+                <a href="#">Donor Login</a>
+                <a href="#">About Blood Donation</a>
+                <a href="#">Register VBD Camp</a>
+            </div>
+
+            <!-- Other Links -->
+            <div class="footer-box">
+                <h3>Other Links</h3>
+                <a href="#">Blood Bank Login</a>
+                <a href="#">Add your Blood Bank</a>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-box">
+                <h3>Contact Info</h3>
+
+                <p>
+                    <img src="images/loc.png" class="icon">
+                    8-2-686/DR/9, Banjara Hills, Hyderabad,<br> Telangana 500034
+                </p>
+
+                <p>
+                    <img src="images/phone.png" class="icon">
+                    +91-869-011-0011
+                </p>
+
+                <p>
+                    <img src="images/mail.png" class="icon">
+                    bookingorgans@gmail.com
+                </p>
+            </div>
+
+        </div>
+
+        <hr class="footer-line">
+
+        <div class="footer-bottom">
+            <p>© 2008–2025 Organs booking service. All Rights Reserved</p>
+
+            <div class="social-icons">
+                <img src="images/instgram.png" class="social">
+                <img src="images/twitter.png" class="social">
+                <img src="images/x.png" class="social">
+                <img src="images/fb.png" class="social">
+            </div>
+        </div>
+
+    </footer>
+    <script src="JS/script_pop_up.js"></script>
+</body>
+
+</html>

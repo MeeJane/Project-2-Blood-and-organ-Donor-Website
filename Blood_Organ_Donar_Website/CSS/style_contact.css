@@ -1,0 +1,426 @@
+.contact .location-section {
+    padding: 20px 40px;
+    font-family:"Roboto", Arial, sans-serif;
+}
+
+.contact .top-bar {
+    display: flex;
+    width: 80%;
+    margin-left: 2%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+    margin-top: 15px;
+    
+}
+
+/* Search Box */
+.contact .search-box {
+    display: flex;
+    align-items: center;
+    width: 39%;
+    height: 40px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #e6e5e5
+}
+
+.contact .search-box input {
+    border: none;
+    color: black;
+    font-weight: 600;
+    width: 260px;
+    background: #e6e5e5;
+    font-size:0.7rem;
+    outline: none;
+}
+
+.contact .icon-img {
+    width: 30px;
+    height: 30px;
+    margin-right: 30px;
+}
+
+/* Find button */
+.contact .find-btn {
+    background: #BE1010;
+    width: 30%;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-size: 14px;
+    align-self: right;
+    white-space: nowrap;
+}
+
+/* Filter Button */
+.contact .filter-btn {
+    border: 1px solid #aaa;
+    background: white;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    width: 25%;
+    gap: 10px;
+}
+
+.contact .btn-icon {
+    width: 25px;
+    height: 25px;  
+}
+ .contact .arrow-icon{
+    width: 22px;
+    height: 22px;
+    margin-left: 25px;
+}
+
+/* Toggle: List / Map */
+.contact .toggle-box {
+    border: 1px solid #000;
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    gap: 10px;
+    width: auto;
+}
+
+.contact .toggle {
+    border: none;
+    padding: 10px 18px;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.contact .toggle-icon {
+    margin-left: 20px;
+    width: 18px;
+    height: 18px;
+}
+
+.contact .toggle.active {
+    background: #BE1010;
+    color: white;
+}
+
+.loc-page {
+    display: flex;
+    margin-left: 5%;
+    width: 90%;
+    background: #f3f3f3;
+    box-shadow: 5px 5px 5px rgb(176, 174, 174);
+    border-top: 2px solid gray;
+}
+
+/* Sidebar */
+.loc-sidebar {
+    width: 28%;
+    background: #e9e9e9;
+    padding: 20px;
+    padding-bottom: 20px;
+    border-right: 1px solid #ccc;
+}
+
+.loc-user-icon {
+    width: 35px;
+    margin-bottom: 20px;
+}
+
+.loc-title {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.loc-step {
+    display: flex;
+    align-items: center;
+    
+    border-left: 4px solid transparent;
+    
+    margin-left: 20px;
+    
+}
+
+.loc-step.active {
+    font-weight: bold;
+    color: black !important;
+   
+}
+
+.loc-step-icon {
+    width: 25px;
+    margin-right: 10px;
+}
+
+.loc-step-title {
+    font-size: 16px;
+    color: #757575;
+    font-weight: bold;
+}
+
+/* Right Section */
+.loc-content {
+    width: 77%;
+    padding: 25px;
+    
+}
+
+.loc-top-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.loc-sort-btn {
+    padding: 10px 25px;
+    background: white;
+    border: 1px solid #444;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Cards */
+.loc-card {
+    display: flex;
+    background: white;
+    
+    margin-bottom: 25px;
+    box-shadow: 0px 0px 4px #ccc;
+    border-radius: 4px;
+    background-color: #dedddd;
+}
+
+.loc-map {
+    width: 180px;
+    height: 200px;
+    border-radius: 5px;
+    object-fit: cover;
+   
+}
+
+.loc-card-body {
+    
+    margin-left: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+}
+
+.loc-center-name {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.loc-address {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.loc-btn-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.loc-blood-btn {
+    background: #BE1010;
+    color: white;
+    border: none;
+    padding-left: 25px;
+    padding-right: 25px;
+    height: 25px;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.loc-organ-btn {
+    background: #c29047;
+    color: white;
+    border: none;
+    padding-left: 25px;
+    padding-right: 25px;
+    height: 25px;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.loc-dates-label {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.loc-date-row {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.loc-date-select {
+    padding: 5px;
+    width: 50%;
+    font-size: 0.8rem;
+    font-weight: bold;
+    
+}
+
+.loc-login-btn {
+    background: #b81212;
+    color: white;
+    text-align: center;
+    width: 22%;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+}
+.contact .loc-page .side-box{
+    background-color: white;
+    border: 1px solid black;
+}
+.contact .loc-sidebar hr{
+    border: 1px solid black;
+    width: 90%;
+    margin-left: 10px;
+}
+
+.contact .contact-section {
+    width: 90%;
+    margin-top: 20px;
+    margin: 30px auto;
+    font-family: Arial, sans-serif;
+}
+
+.contact .contact-section .top-line {
+    width: 105%;
+    margin-right: 10px;
+    border: none;
+    border-top: 1px solid black;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.contact .contact-section h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.contact .contact-section .small-line {
+    width: 220px;
+    border: none;
+    border-top: 1px solid #0a0a0a;
+    margin: 30px 0 25px 0;
+}
+
+.contact .contact-section p {
+
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    font-family: "Roboto";
+}
+
+/* Tablet devices (768px and down) */
+@media (max-width: 768px) {
+  .why-donate {
+    padding: 20px 15px;
+    text-align: center;
+  }
+
+  .why-donate .content {
+    width: 95%;
+  }
+
+  .why-donate h2 {
+    font-size: 22px;
+  }
+
+  .why-donate hr {
+    width: 100%;
+  }
+
+  .why-donate .box {
+    width: 100%;
+    padding: 20px;
+    font-size: 0.85rem;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    margin: 20px 0;
+  }
+
+  .btn {
+    justify-content: center;
+    font-size: 14px;
+    padding: 12px 20px;
+    width: 100%;
+  }
+
+  .btn img, .btn a img {
+    width: 18px;
+  }
+
+  .benefits-section, .before-section {
+    padding: 15px 10px;
+  }
+}
+
+/* Mobile devices (480px and down) */
+@media (max-width: 480px) {
+  .why-donate {
+    padding: 15px 10px;
+  }
+
+  .why-donate h2 {
+    font-size: 20px;
+  }
+
+  .why-donate .box {
+    padding: 15px;
+    font-size: 0.8rem;
+    margin-top: 15px;
+  }
+
+  .buttons {
+    gap: 12px;
+    margin: 15px 0;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 10px 15px;
+  }
+
+  .btn img, .btn a img {
+    width: 16px;
+  }
+
+  .benefits-section {
+    padding: 10px 5px;
+  }
+
+  .before-section {
+    padding: 10px 5px;
+    margin-top: 30px;
+  }
+}
+
